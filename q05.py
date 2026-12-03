@@ -1,0 +1,5 @@
+n = float(input("Enter a number: "))
+print("Square =", n * n)
+print("Cube =", n * n * n)
+print("Square using ** =", n ** 2)
+print("Cube using ** =", n ** 3)
